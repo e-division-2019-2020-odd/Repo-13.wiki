@@ -12,8 +12,8 @@
 
 |Sl. No|Questions|Answers|Objective|Function|Constraint|
 |--|--|--|--|--|--|
-|1.|What is the purpose of using walking bot?|Learning it's movements|Learning|Movements||
-|2.|What type of materials should be used?|Metal & Plastic| | |Resource|
+|1.|What is the purpose of using walking bot?|Learning it's Movements||Movements||
+|2.|What type of materials should be used?|Metal & Plastic such that it should be hard|Hardness| |Resource|
 |3.|What type of actions it has to perform?|To Walk and speak| |Walking and Speaking| |
 |4.|What should be the size of your bot?|As small as possible|| |Size|
 |5.|What should be the weight of the bot?|1.2Kg|| |Weight| 
