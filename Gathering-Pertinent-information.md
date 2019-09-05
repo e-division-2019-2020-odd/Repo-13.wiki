@@ -15,7 +15,8 @@
 By above Materials our team is ready to Gooo......!!!
 
 ## Ready Solution For our Need statement, Walking bot
-# 1)![Walking bot](https://www.clementoni.com/media/prod/en/61778/walking-bot_M3ptu6G.jpg) 
+# 1) Clementoni Walking Bot
+![Walking bot](https://www.clementoni.com/media/prod/en/61778/walking-bot_M3ptu6G.jpg) 
 
 Description : This Direct solution is prepared by **Clementoni**
 ### PRODUCT SPECIFICATIONS
