@@ -57,7 +57,7 @@
 
 |Problem definition version 1.1|
 |--|
-|Design a walking bot which should have good arrangement of bones,consuming less space, user friendly with easy control system and a hard body|
+|Design a walking bot which should have good arrangement of bones, consuming less space, user friendly with easy control system and a hard body|
 
 ## Constraints
 * Resource
@@ -66,11 +66,19 @@
 
 |Problem definition version 1.2|
 |--|
-|Design a walking bot which should have good arrangement of bones that is made up of plastic and metal material,consuming less space and weighing 1.2Kg, user friendly with easy control system and a hard body in abudget if Rs.2000|
+|Design a walking bot in a budget of Rs.2000 which should have good arrangement of bones that is made up of plastic and metal material, consuming less space and weighing 1.2Kg, user friendly with easy control system and a hard body |
 
 ## Functions
+* Movement
 * Walking and Speaking
 * To respond users' command
+
+|Problem definition version 1.3|
+|--|
+|Design a walking bot in a budget of Rs.2000 which should have good arrangement of bones that is made up of plastic and metal material to move as per the users' command, consuming less space and weighing 1.2Kg, user friendly with easy control system and a hard body.As per the users' command the bot should be capable to respond to users and do some basic functions like walking and speaking |
+
+
+
 
 
 
