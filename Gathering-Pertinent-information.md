@@ -26,6 +26,8 @@ COPYRIGHT  : Produced under licence from SCMG Enterprises Ltd. Science Museum ®
  * With its moving joints, the little robot actually moves and walks like a real bionic four-legged friend!
  * The illustrated manual is full of scientific information to guide the child in assembling the robot and give an introduction to the world of robotics.
 
+**Source** : https://www.clementoni.com/en/61778-walking-bot/
+
 # 2)**AntBot, the first walking robot that navigates without GPS**
 ![https://indianexpress.com/article/technology/science/first-walking-robot-that-navigates-without-gps-5587055/](https://images.indianexpress.com/2019/02/antbot-759.jpg?w=759&h=422&imflag=true)
 
@@ -40,6 +42,8 @@ Armed with this information, AntBot has been shown to be able, like the desert a
 Weighing only 2.3 kg, this robot has six feet for increased mobility, allowing it to move in complex environments, precisely where deploying wheeled robots and drones can be complicated.
 
 The optical compass developed by the scientists is sensitive to the sky’s polarised ultraviolet radiation. Using this “celestial compass,” AntBot measures its heading with precision by clear or cloudy weather.
+
+**Source** : https://indianexpress.com/section/technology/
 
 
 
