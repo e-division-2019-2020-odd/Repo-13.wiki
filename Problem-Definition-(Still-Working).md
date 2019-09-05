@@ -36,9 +36,9 @@
 
 # 1.2 Prioritized Design Objectives
 
-Pair Wise comparison chart
+## Pair Wise comparison chart
 |Objectives|Hardness|Small Size|User friendly||Attractive|Score|
-|---|---|---|---|---|----|---|
+|---|---|---|---|---|----|
 |Stable|***|1|1|1|1|4|
 |User friendly and lighter|0|***|1|1|1|3|
 |Small|0|0|***|1|1|2|
