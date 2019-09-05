@@ -43,9 +43,9 @@
 |---|---|---|---|---|---|---|
 |Hardness| *** |0|0|0|0|0|
 |Small Size|1| *** |1|0|1|3|
-|User friendly|0|0||1|1|2|
-|Good arrangement of bones|0|0|0||1|1|
-|Easy Control|0|0|0|0||0|
+|User friendly|1|0| *** |0|1|2|
+|Good arrangement of bones|1|1|1|***|1|4|
+|Easy Control|1|0|0|0|***|1|
 
 Rank the objectives in order of decrrasing value of importance and the list is
 1. stable
