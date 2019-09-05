@@ -20,7 +20,7 @@
 |6.|In what way should the bot interact with the user?|In a friendly Nature|User Frienldy|||
 |7.|How much money would you invest?|2000|||Money|
 |8.|What learning is expected for children?|Diversity in the way the bones are arranged|Arrangement of bones||
-|9.|What do children control over walking bot?|Forward and Backward Movement of Bot||To respond to users command
+|9.|What do children control over walking bot?|Forward and Backward Movement of Bot||To respond users' command
 |10.|Should the bot walk along the stairs?|No, not necessary||||
 |11.|What is the age group of Children?|10 to 13|Easy controllable|||
   
@@ -67,6 +67,10 @@
 |Problem definition version 1.2|
 |--|
 |Design a walking bot which should have good arrangement of bones that is made up of plastic and metal material,consuming less space and weighing 1.2Kg, user friendly with easy control system and a hard body in abudget if Rs.2000|
+
+## Functions
+* Walking and Speaking
+* To respond users' command
 
 
 
