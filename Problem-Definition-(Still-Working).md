@@ -29,14 +29,15 @@
  |Sl.No|Objectives|
  |---|----|
  |1.|The body of the bot should be Hard|
- |2.|The bot should interact with the children in a friendly manner|
- |3.|It has to be small as much as possible|
- |4.||
- |5.|It should be attractive|
+ |2.|It should to be Small as much as possible|
+ |3.|The bot should interact with the children in a Friendly manner|
+ |4.|The bot should be equipped with good Arrangement of bones|
+ |5.|It should be Controllable easily|
 
 # 1.2 Prioritized Design Objectives
-|o
-Objectives|Stable|User Friendly and lighter|Small|Cost Effective|Attractive|Score|
+
+Pair Wise comparison chart
+|Objectives|Hardness|Small Size|User friendly||Attractive|Score|
 |---|---|---|---|---|----|---|
 |Stable|***|1|1|1|1|4|
 |User friendly and lighter|0|***|1|1|1|3|
