@@ -1,12 +1,12 @@
-A.Designers:        
+A.Designers :-        
 1.    Gouri S. Hallad  
 1.    Deepak Kumar B.P.                 
 1.    Preetham G.R.                   
 1.    Yashwanth B. Angadi
 
-B.Client:School Biology Lab
+B.Client :- School Biology Lab
 
-C.User:Teacher and students
+C.User :- Teacher and students
 
 |sl no|Questions|Answers|Objective|Function|Constraint|
 |--|--|--|--|--|--|
