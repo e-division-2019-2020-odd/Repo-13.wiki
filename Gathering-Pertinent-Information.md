@@ -26,6 +26,8 @@ COPYRIGHT  : Produced under licence from SCMG Enterprises Ltd. Science Museum ®
  * Contains 40 pieces all to be assembled to bring a little robot to life. A twin-axle motor operates through various gears, enabling the robot to walk.
  * With its moving joints, the little robot actually moves and walks like a real bionic four-legged friend!
 
+** Price :- Rs.2100
+
 **Source** : https://www.clementoni.com/en/61778-walking-bot/
 
 ## 2)**AntBot, the first walking robot that navigates without GPS**
