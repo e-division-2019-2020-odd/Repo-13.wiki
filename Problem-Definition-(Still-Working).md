@@ -55,7 +55,10 @@
 1. Easy Control
 1. Hardness
 
-|## Problem definition version 1.1|
+|Problem definition version 1.1|
 |--|
 |Design a walking bot which should have good arrangement of bones,consuming less space, user friendly with easy control system and a harder body|
+
+## Constraints
+1.
 
