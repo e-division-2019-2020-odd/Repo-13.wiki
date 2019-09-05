@@ -37,7 +37,7 @@
 
 # 1.2 Prioritized Design Objectives
 
-## Pair Wise comparison chart
+## Pair wise Comparison Chart
 
 |Objectives|Hardness|Small Size|User friendly|Good arrangement of bones|Easy Control|Score|
 |---|---|---|---|---|---|---|
@@ -55,6 +55,7 @@
 1. Easy Control
 1. Hardness
 
-## Problem definition version 1.1
-Design a walking bot which has to be statically and dynamically stable,user friendly,lighter,small in size,cost-effective and atttractive.
+|## Problem definition version 1.1|
+|--|
+|Design a walking bot which should have good arrangement of bones,consuming less space, user friendly with easy control system and a harder body|
 
