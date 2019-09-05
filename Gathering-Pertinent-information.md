@@ -14,8 +14,8 @@
 
 By above Materials our team is ready to Gooo......!!!
 
-## Ready Solution For our Need statement, Walking bot
-# 1) Clementoni Walking Bot
+# Ready Solution For our Need statement, Walking bot
+## 1) Clementoni Walking Bot
 ![Walking bot](https://www.clementoni.com/media/prod/en/61778/walking-bot_M3ptu6G.jpg) 
 
 Description : This Direct solution is prepared by **Clementoni**
@@ -29,7 +29,7 @@ COPYRIGHT  : Produced under licence from SCMG Enterprises Ltd. Science Museum ®
 
 **Source** : https://www.clementoni.com/en/61778-walking-bot/
 
-# 2)**AntBot, the first walking robot that navigates without GPS**
+## 2)**AntBot, the first walking robot that navigates without GPS**
 ![https://indianexpress.com/article/technology/science/first-walking-robot-that-navigates-without-gps-5587055/](https://images.indianexpress.com/2019/02/antbot-759.jpg?w=759&h=422&imflag=true)
 
 Ants use polarised light and ultraviolet radiation to locate themselves in space. Cataglyphis desert ants in particular can cover several hundreds of metres in direct sunlight in the desert to find food, then return in a straight line to the nest, without getting lost.
