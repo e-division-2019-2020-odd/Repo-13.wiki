@@ -34,17 +34,18 @@
  |4.|The bot should be equipped with good Arrangement of bones|
  |5.|It should be Controllable easily|
 
+
 # 1.2 Prioritized Design Objectives
 
 ## Pair Wise comparison chart
 
 |Objectives|Hardness|Small Size|User friendly||Good arrangement of bones|Easy Control|Score|
-|--|--|--|--|--|--|--|
-|Stable||1|1|1|1|4|
-|User friendly and lighter|0||1|1|1|3|
-|Small|0|0||1|1|2|
-|Cost effective|0|0|0||1|1|
-|Attractive|0|0|0|0||0|
+|---|---|---|---|---|---|---|
+|Hardness||1|1|1|1|4|
+|Small Size|0||1|1|1|3|
+|User friendly|0|0||1|1|2|
+|Good arrangement of bones|0|0|0||1|1|
+|Easy Control|0|0|0|0||0|
 
 Rank the objectives in order of decrrasing value of importance and the list is
 1. stable
