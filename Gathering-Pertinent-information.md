@@ -14,7 +14,18 @@
 
 By above Materials our team is ready to Gooo......!!!
 
-# Discription
+## Ready Solution For our Need statement, Walking bot
+![Walking bot](https://www.clementoni.com/media/prod/en/61778/walking-bot_M3ptu6G.jpg) 
+
+Description : This Direct solution is prepared by **# Clementoni**
+### PRODUCT SPECIFICATIONS
+DIMENTIONS : 6,00 x 27,60 x 18,80 cm
+COPYRIGHT  : Produced under licence from SCMG Enterprises Ltd. Science Museum ® SCMG and designs © SCMG. Every purchase supports the museum. www.sciencemuseum.org.uk
+ * A science kit to build a lovable little robot in a simple and fun way!
+ * Contains 40 pieces all to be assembled to bring a little robot to life. A twin-axle motor operates through various gears, enabling the robot to walk.
+ * With its moving joints, the little robot actually moves and walks like a real bionic four-legged friend!
+ * The illustrated manual is full of scientific information to guide the child in assembling the robot and give an introduction to the world of robotics.
+
 
 
 
