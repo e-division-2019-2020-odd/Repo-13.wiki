@@ -1,8 +1,8 @@
-A.Designers:     
-                  1. Gouri S Hallad 
-                  2. Preetham G.R.
-                  3. Deepak kumar B.P
-                  4. Yashwanth B Angadi
+A.Designers:        
+1.    Gouri S. Hallad  
+1.    Deepak Kumar B.P.                 
+1.    Preetham G.R.                   
+1.    Yashwanth B. Angadi
 
 B.Client:School Biology Lab
 
