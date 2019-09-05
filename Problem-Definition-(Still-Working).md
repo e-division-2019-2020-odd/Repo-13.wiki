@@ -47,12 +47,13 @@
 |Good arrangement of bones|1|1|1|***|1|4|
 |Easy Control|1|0|0|0|***|1|
 
-Rank the objectives in order of decrrasing value of importance and the list is
-1. stable
-1. user friendly and lighter
-1. small
-1. cost-effective
-1. attractive
+## Prioritized Design Objectives
+
+1. Good arrangement of bones
+1. Small Size
+1. User friendly
+1. Easy Control
+1. Hardness
 
 ## Problem definition version 1.1
 Design a walking bot which has to be statically and dynamically stable,user friendly,lighter,small in size,cost-effective and atttractive.
