@@ -17,8 +17,8 @@
 |3.|What type of actions it has to perform?|To Walk and speak| |Walking and Speaking| |
 |4.|What should be the size of your bot?|As small as possible|| |Size|
 |5.|What should be the weight of the bot?|1.2Kg|| |Weight| 
-|6.|Should the bot interact with the user?|Yes, when we command it|sound| |Interaction| |
-|7.|How much money would you invest?|2000|money| | |Money|
+|6.|Should the bot interact with the user?|Yes, when we command it|| |Interaction|
+|7.|How much money would you invest?|2000|||Money|
 
 # 1.1 identify client's objectives
  |sl.No|objectives|
