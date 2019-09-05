@@ -23,6 +23,7 @@
 |9.|What do children control over walking bot?|Forward and Backward Movement of Bot||To respond to users command
 |10.|Should the bot walk along the stairs?|No, not necessary||||
 
+
 # 1.1 Client's objectives:-
  |Sl.No|Objectives|
  |---|----|
