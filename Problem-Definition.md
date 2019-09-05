@@ -10,15 +10,15 @@
 ## C.User :- 
 * Teacher and students
 
-|sl no|Questions|Answers|Objective|Function|Constraint|
+|Sl. No|Questions|Answers|Objective|Function|Constraint|
 |--|--|--|--|--|--|
-|1.|what is the purpose of using walking bot?|learning|learning|movements||
-|2.|what type of materials should be used?|metal & plastic| | | |
-|3.|what type of movements it has to perform?|walk| |walking| |
-|4.|what should be the size of your bot?|12*12*12|size| | |
-|5.|what should be the weight of the bot?|1.2kg|weight| | | |
-|6.|should the bot interact with the user?|ya when we command it|sound| | | |
-|7.|how much money would you invest?|2000|money| | | |
+|1.|What is the purpose of using walking bot?|Learning it's movements|Learning|Movements||
+|2.|What type of materials should be used?|Metal & Plastic| | | |
+|3.|What type of movements it has to perform?|To Walk and speak| |Walking and Speaking| |
+|4.|What should be the size of your bot?|As small as possible|| |Size|
+|5.|What should be the weight of the bot?|1.2Kg|| | | |
+|6.|Should the bot interact with the user?|Yes, when we command it|sound| | | |
+|7.|How much money would you invest?|2000|money| | | |
 
 # 1.1 identify client's objectives
  |sl.No|objectives|
