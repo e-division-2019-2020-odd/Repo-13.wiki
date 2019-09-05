@@ -20,23 +20,24 @@
 |6.|Should the bot interact with the user?|Yes, when we command it|| |Interaction|
 |7.|How much money would you invest?|2000|||Money|
 
-# 1.1 identify client's objectives
- |sl.No|objectives|
+# 1.1 Identify client's objectives
+ |Sl.No|Objectives|
  |---|----|
- |1.|the walking bot has to be statically and dynamically stable|
- |2.|it has to be safe(user friendly) and lighter|
- |3.|it has to be small in size|
- |4.|it should be cost effective|
- |5.|it should be attractive|
+ |1.|The walking bot has to be statically and dynamically stable|
+ |2.|It has to be safe(user friendly) and lighter|
+ |3.|It has to be small in size|
+ |4.|It should be cost effective|
+ |5.|It should be attractive|
 
-# 1.2 Prioritize the identified design objectives
-|objectives|stable|user friendly and lighter|small|cost effective|attraction|score|
+# 1.2 Prioritized Design Objectives
+|o
+Objectives|Stable|User Friendly and lighter|Small|Cost Effective|Attractive|Score|
 |---|---|---|---|---|----|---|
-|stable|***|1|1|1|1|4|
-|user friendly and lighter|0|***|1|1|1|3|
-|small|0|0|***|1|1|2|
-|cost effective|0|0|0|***|1|1|
-|attractive|0|0|0|0|***|0|
+|Stable|***|1|1|1|1|4|
+|User friendly and lighter|0|***|1|1|1|3|
+|Small|0|0|***|1|1|2|
+|Cost effective|0|0|0|***|1|1|
+|Attractive|0|0|0|0|***|0|
 
 Rank the objectives in order of decrrasing value of importance and the list is
 1. stable
