@@ -17,10 +17,11 @@
 |3.|What type of actions it has to perform?|To Walk and Speak| |Walking and Speaking| |
 |4.|What should be the size of your bot?|As small as possible|| |Size|
 |5.|What should be the weight of the bot?|1.2Kg|| |Weight| 
-|6.|In what way should the bot interact with the user?|In a friendly Nature||User Frienldy||
+|6.|In what way should the bot interact with the user?|In a friendly Nature|User Frienldy|||
 |7.|How much money would you invest?|2000|||Money|
 |8.|What learning is expected for children?|Diversity in the way the bones are arranged|Arrangement of bones||
 |9.|What do children control over walking bot?|Forward and Backward Movement of Bot||To respond to users command
+|10.|Should the bot walk along the stairs?|No, not necessary||||
 
 # 1.1 Client's objectives:-
  |Sl.No|Objectives|
