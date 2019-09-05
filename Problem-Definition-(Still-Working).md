@@ -41,8 +41,8 @@
 
 |Objectives|Hardness|Small Size|User friendly|Good arrangement of bones|Easy Control|Score|
 |---|---|---|---|---|---|---|
-|Hardness|***|1|1|1|1|4|
-|Small Size|0||1|1|1|3|
+|Hardness| *** |0|0|0|0|0|
+|Small Size|1| *** |1|0|1|3|
 |User friendly|0|0||1|1|2|
 |Good arrangement of bones|0|0|0||1|1|
 |Easy Control|0|0|0|0||0|
