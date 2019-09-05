@@ -19,7 +19,7 @@
 |5.|What should be the weight of the bot?|1.2Kg|| |Weight| 
 |6.|Should the bot interact with the user?|Yes, when we command it||Interaction||
 |7.|How much money would you invest?|2000|||Money|
-
+|8.|What learning is expected for children?|Diversity in the way the bones are arranged|Good Bone Arrangment|||
 # 1.1 Client's objectives:-
  |Sl.No|Objectives|
  |---|----|
