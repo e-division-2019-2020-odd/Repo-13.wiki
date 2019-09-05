@@ -20,7 +20,7 @@
 |6.|Should the bot interact with the user?|Yes, when we command it|| |Interaction|
 |7.|How much money would you invest?|2000|||Money|
 
-# 1.1 Identify client's objectives
+# 1.1 Client's objectives:-
  |Sl.No|Objectives|
  |---|----|
  |1.|The walking bot has to be statically and dynamically stable|
