@@ -39,7 +39,7 @@
 
 ## Pair Wise comparison chart
 
-|Objectives|Hardness|Small Size|User friendly||Good arrangement of bones|Easy Control|Score|
+|Objectives|Hardness|Small Size|User friendly|Good arrangement of bones|Easy Control|Score|
 |---|---|---|---|---|---|---|
 |Hardness||1|1|1|1|4|
 |Small Size|0||1|1|1|3|
