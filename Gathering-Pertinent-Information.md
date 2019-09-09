@@ -45,6 +45,8 @@ Weighing only 2.3 kg, this robot has six feet for increased mobility, allowing i
 
 The optical compass developed by the scientists is sensitive to the sky’s polarised ultraviolet radiation. Using this “celestial compass,” AntBot measures its heading with precision by clear or cloudy weather.
 
+## **price=3000**
+
 **Source** : https://indianexpress.com/section/technology/
 
 
