@@ -60,7 +60,8 @@
 
 ## Constraints
 * Resource
-* weight 
+* weight
+* Size 
 * Money
 
 |Problem definition version 1.2|
