@@ -23,7 +23,7 @@
 |9.|What do children control over walking bot?|Forward and Backward Movement of Bot||To respond users' command
 |10.|Should the bot walk along the stairs?|No, not necessary||||
 |11.|What is the age group of Children?|10 to 13|Easy controllable|||
-|12.|should it have wheels as its legs or the tracks as its legs?|it should have tracks as its wheels| |wheels| |
+|12.|should it have wheels as its legs or the tracks as its legs?|it should have tracks as its legs| |wheels| |
   
 
 # 1.1 Client's objectives:-
@@ -74,7 +74,7 @@
 
 |Problem definition version 1.3|
 |--|
-|Design a walking bot in a budget of Rs.2000 which should have good arrangement of bones that is made up of plastic and metal material to move as per the users' command, consuming less space and weighing 1.2Kg, user friendly with easy control system and a hard body. As per the users' command the bot should be capable to respond to users and do some basic functions like walking and speaking |
+|Design a walking bot in a budget of Rs.2000 which should have good arrangement of bones that is made up of plastic and metal material to move as per the users' command, consuming 12inchesx12inchesx12inches space and weighing 1.2Kg, user friendly with easy control system and a hard body. As per the users' command the bot should be capable to respond to users and do some basic functions like walking and speaking |
 
 
 
