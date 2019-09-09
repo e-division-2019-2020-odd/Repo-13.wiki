@@ -71,7 +71,7 @@
 ## Functions
 * Movement
 * Walking and Speaking
-* To respond users' command
+* To respond to the users' command
 
 |Problem definition version 1.3|
 |--|
