@@ -15,7 +15,7 @@
 |1.|What is the purpose of using walking bot?|Learning it's Movements||Movements||
 |2.|What type of materials should be used?|Metal & Plastic such that it should be hard|Hardness| |Resource|
 |3.|What type of actions it has to perform?|To Walk and Speak| |Walking and Speaking| |
-|4.|What should be the size of your bot?|As small as possible|Size|||
+|4.|What should be the size of your bot?|12inches/12inches/12inches|||size|
 |5.|What should be the weight of the bot?|1.2Kg|| |Weight| 
 |6.|In what way should the bot interact with the user?|In a friendly Nature|User Frienldy|||
 |7.|How much money would you invest?|2000|||Money|
@@ -23,26 +23,26 @@
 |9.|What do children control over walking bot?|Forward and Backward Movement of Bot||To respond users' command
 |10.|Should the bot walk along the stairs?|No, not necessary||||
 |11.|What is the age group of Children?|10 to 13|Easy controllable|||
+|12.|should it have wheels as its legs or the tracks as its legs?|it should have tracks as its wheels| |wheels| |
   
 
 # 1.1 Client's objectives:-
  |Sl.No|Objectives|
  |---|----|
  |1.|The body of the bot should be Hard|
- |2.|It should to be Small as much as possible|
- |3.|The bot should interact with the children in a Friendly manner|
- |4.|The bot should be equipped with good Arrangement of bones|
- |5.|It should be Controllable easily|
+ |2.|The bot should interact with the children in a Friendly manner|
+ |3.|The bot should be equipped with good Arrangement of bones|
+ |4.|It should be Controllable easily|
 
 
 # 1.2 Prioritized Design Objectives
 
 ## Pair wise Comparison Chart
 
-|Objectives|Hardness|Small Size|User friendly|Good arrangement of bones|Easy Control|Score|
+|Objectives|Hardness|Size|User friendly|Good arrangement of bones|Easy Control|Score|
 |---|---|---|---|---|---|---|
 |Hardness| *** |0|0|0|0|0|
-|Small Size|1| *** |1|0|1|3|
+|Size|1| *** |1|0|1|3|
 |User friendly|1|0| *** |0|1|2|
 |Good arrangement of bones|1|1|1|***|1|4|
 |Easy Control|1|0|0|0|***|1|
@@ -50,7 +50,6 @@
 ## Prioritized Design Objectives
 
 1. Good arrangement of bones
-1. Small Size
 1. User friendly
 1. Easy Control
 1. Hardness
