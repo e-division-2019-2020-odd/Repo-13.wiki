@@ -24,7 +24,7 @@
 |10.|Should the bot walk along the stairs?|No, not necessary||||
 |11.|What is the age group of Children?|10 to 13|Easy controllable|||
 |12.|Should it have wheels as its legs or the tracks as its legs?|It should have tracks as its legs| |wheels| |
-|13.|What should be the gesture of bot?|The gesture of bot should be like a lion||Lion like gesture||
+|13.|What should be the gesture of bot?|The gesture of bot should be like a lion|||Lion like gesture|
   
 
 # 1.1 Client's objectives:-
