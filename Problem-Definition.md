@@ -25,6 +25,7 @@
 |11.|What is the age group of Children?|10 to 13|Easy controllable|||
 |12.|Should it have wheels as its legs or the tracks as its legs?|It should have tracks as its legs| |wheels| |
 |13.|What should be the gesture of bot?|The gesture of bot should be like a lion|||Lion like gesture|
+|14.|Literally do you want lion or cob?|Actually we want a walking bot that looks like lion's cob|Lion should look like its cob|||
   
 
 # 1.1 Client's objectives:-
