@@ -4,6 +4,7 @@
 ### *     Preetham G.R.     
 ### *     Yashwanth B. Angadi
 
+
 ## B. Client :- 
 * School Biology Lab
 
@@ -12,71 +13,84 @@
 
 |Sl. No|Questions|Answers|Objective|Function|Constraint|
 |--|--|--|--|--|--|
-|1.|What is the purpose of using walking bot?|Learning it's Movements||Movements||
+|1.|What is the purpose of using walking bot?|Learning it's Movements|learning|movements||
 |2.|What type of materials should be used?|Metal & Plastic such that it should be strong|Hardness| |Resource|
-|3.|What type of actions it has to perform?|To Walk and Speak| |Walking and Speaking| |
-|4.|What should be the size of your bot?|12inches/12inches/12inches|||size|
-|5.|What should be the weight of the bot?|less than 1.2Kg|| |Weight| 
-|6.|In what way should the bot interact with the user?|Ithss|User Frienldy|||
+|3.|What type of actions it has to perform?|To Walk and jump| |Walking and jumping| |
+|4.|What should be the size of your bot?|Less than 15inchesx5inchesx12inches|||size|
+|5.|What should be the weight of the bot?|Less than 1.2Kg|| |Weight| 
+|6.|In what way should the bot interact with the user?|The lion should roar for the user's command|User Frienldy|||
 |7.|How much money would you invest?|3500 or less than it|||Money|
 |8.|What learning is expected for children?|Diversity in the way the bones are arranged|Arrangement of bones||
-|9.|What do children control over walking bot?|Forward and Backward Movement of Bot||To respond users' command
-|10.|Should the bot walk along the stairs?|No, not necessary||||
-|11.|What is the age group of Children?|10 to 13|Easy controllable|||
-|13.|What should be the gesture of bot?|The gesture of bot should be a lion|||Lion gesture|
-|14.|Literally do you want lion or cob?|Actually we want a walking bot that looks lion's cub|Lion should look like its cub|||
+|9.|What do children control over walking bot?|Forward and Backward Movement of Bot|||
+|10.|Should the bot walk go along the stairs?|No, not necessary||||
+|11.|What is the age group of Children?|10 to 13||||
+|12.|Type of walking bot that you prefer?|The bot should be a lion|||Lion|
+|13.|do you want a lion cub or adult lion?|we want an adult lion|Adult lion|||
+|14.|Do you want you bot to respond to the users command?|yes the lion has to roar||roar||
+|14.|you want the lion to have fur around its neck?|yes,we want the fur around its neck| | |Fur|
+|15.|When the bot delivered?|I need the bot within 15 days| | |time|
   
 
 # 1.1 Client's objectives:-
  |Sl.No|Objectives|
  |---|----|
  |1.|The body of the bot should be strong|
- |2.|The bot should interact with the children in a Friendly manner|
- |3.|The bot should be equipped with good Arrangement of bones|
- |4.|It should be Controllable easily|
+ |2.|The bot should be stable|
+ |3.|Diversities in the arrangement of bones|
+ |4.|interaction of the bot|
+ |5.|It should be Controllable easily|
 
 
 # 1.2 Prioritized Design Objectives
 
 ## Pair wise Comparison Chart
 
-|Objectives|Hardness|User friendly|Good arrangement of bones|Easy Control|Score|
+|Objectives|Diverse arrangement of bones|Stable|Strong|Interaction|User friendly|Score|
 |---|---|---|---|---|---|---|
-|Hardness| *** |0|0|0|0|0|
-|User friendly|1|0| *** |0|1|2|
-|Good arrangement of bones|1|1|1|***|1|4|
-|Easy Control|1|0|0|0|***|1|
+|Diverse arrangement of bones|***|1|1|1|1|4|
+|Stable|0|***|1|1|1|3|
+|Strong|0|0|***  |1|1|2|
+|Interaction|0|0|0|***|1|1|
+|User friendly|0|0|0|0|***|0|
 
 ## Prioritized Design Objectives
 
-1. Good arrangement of bones
-1. User friendly
-1. Easy Control
-1. Hardness
+1.  Diverse arrangement of bones
+1.  Stable
+1.  Strong
+1.  Interaction
+1.  User friendly
 
 |Problem definition version 1.1|
 |--|
-|Design a walking bot which should have good arrangement of bones,user friendly with easy control system and a strong body|
+|"Design a lion which has diverse arrangements of bones,it has to be stable,strong,interactive and user friendly". |
 
 ## Constraints
-1. Weight
-1. Size 
-1. Money
+1.  Use only metal and plastic as a resource to prepare the bot.
+1.  The size of the bot shouldn't exceed 15inchesx5inchesx12inches.
+1.  The weight of the bot shouldn't exceed 1.2kg.
+1.  We want fur around the lions neck.
+1.  money should be managed within 3500. 
+1.  time limitation of 15 days.
+
+
+
 
 
 |Problem definition version 1.2|
 |--|
-|Design a walking bot in a budget of Rs.2000 which should have good arrangement of bones that is made up of plastic and metal material, consuming 12inchesx12inchesx12inches space and weighing 1.2Kg, user friendly with easy control system and a hard body |
+|"Design a lion which has diverse arrangements of bones,it has to be stable,strong,interactive and user friendly".Use only metal and plastic as a resource to prepare the bot,the size of the bot shouldn't exceed 15inchesx5inchesx12inches, the weight of the bot shouldn't exceed 1.2kg,the cost of the bot should be managed within 3500 and it must be covered with the fur around its neck and the bot should be delivered within 15 days. |
 
 ## Functions
-* Movement 
-
-* Walking and Speaking
-* To respond to the users' command
+1. movements
+* moving forward,behind,right and left
+* jumping
+2. To respond to the user's command
+* roaring
 
 |Problem definition version 1.3|
 |--|
-|Design a walking bot in a budget of Rs.2000 which should have good arrangement of bones that is made up of plastic and metal material to move as per the users' command, consuming 15inchesx5inchesx12inches space and weighing less than 1.5Kg , user friendly with easy control system and a strong body. As per the users' command the bot should be capable to respond to users and do some basic functions like walking ahead and behind and speaking when the command is given |
+|"Design a lion which has diverse arrangements of bones,it has to be stable,strong,interactive and user friendly".Use only metal and plastic as a resource to prepare the bot,the size of the bot shouldn't exceed 15inchesx5inchesx12inches, the weight of the bot shouldn't exceed 1.2kg,the cost of the bot should be managed within 3500 and it must be covered with the fur around its neck and the bot should be delivered within 15 days.The bot  |
 
 
 
