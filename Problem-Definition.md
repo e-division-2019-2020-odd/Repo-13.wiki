@@ -13,19 +13,18 @@
 |Sl. No|Questions|Answers|Objective|Function|Constraint|
 |--|--|--|--|--|--|
 |1.|What is the purpose of using walking bot?|Learning it's Movements||Movements||
-|2.|What type of materials should be used?|Metal & Plastic such that it should be hard|Hardness| |Resource|
+|2.|What type of materials should be used?|Metal & Plastic such that it should be strong|Hardness| |Resource|
 |3.|What type of actions it has to perform?|To Walk and Speak| |Walking and Speaking| |
 |4.|What should be the size of your bot?|12inches/12inches/12inches|||size|
-|5.|What should be the weight of the bot?|1.2Kg|| |Weight| 
-|6.|In what way should the bot interact with the user?|In a friendly Nature|User Frienldy|||
+|5.|What should be the weight of the bot?|less than 1.2Kg|| |Weight| 
+|6.|In what way should the bot interact with the user?|Ithss|User Frienldy|||
 |7.|How much money would you invest?|3500 or less than it|||Money|
 |8.|What learning is expected for children?|Diversity in the way the bones are arranged|Arrangement of bones||
 |9.|What do children control over walking bot?|Forward and Backward Movement of Bot||To respond users' command
 |10.|Should the bot walk along the stairs?|No, not necessary||||
 |11.|What is the age group of Children?|10 to 13|Easy controllable|||
-|12.|Should it have wheels as its legs or the tracks as its legs?|It should have tracks as its legs| |wheels| |
-|13.|What should be the gesture of bot?|The gesture of bot should be like a lion|||Lion like gesture|
-|14.|Literally do you want lion or cob?|Actually we want a walking bot that looks like lion's cob|Lion should look like its cob|||
+|13.|What should be the gesture of bot?|The gesture of bot should be a lion|||Lion gesture|
+|14.|Literally do you want lion or cob?|Actually we want a walking bot that looks lion's cub|Lion should look like its cub|||
   
 
 # 1.1 Client's objectives:-
@@ -57,13 +56,13 @@
 
 |Problem definition version 1.1|
 |--|
-|Design a walking bot which should have good arrangement of bones,consuming 12inchesx12inchesx12inches space and user friendly with easy control system and a hard body|
+|Design a walking bot which should have good arrangement of bones,user friendly with easy control system and a strong body|
 
 ## Constraints
-1. Resource
 1. Weight
 1. Size 
 1. Money
+
 
 |Problem definition version 1.2|
 |--|
