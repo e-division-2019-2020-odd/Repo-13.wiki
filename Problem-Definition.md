@@ -23,7 +23,8 @@
 |9.|What do children control over walking bot?|Forward and Backward Movement of Bot||To respond users' command
 |10.|Should the bot walk along the stairs?|No, not necessary||||
 |11.|What is the age group of Children?|10 to 13|Easy controllable|||
-|12.|should it have wheels as its legs or the tracks as its legs?|it should have tracks as its legs| |wheels| |
+|12.|Should it have wheels as its legs or the tracks as its legs?|It should have tracks as its legs| |wheels| |
+|13.|What should be the gesture of bot?|The gesture of bot should be like a lion||Lion like gesture||
   
 
 # 1.1 Client's objectives:-
@@ -58,10 +59,10 @@
 |Design a walking bot which should have good arrangement of bones,consuming 12inchesx12inchesx12inches space and user friendly with easy control system and a hard body|
 
 ## Constraints
-* Resource
-* Weight
-* Size 
-* Money
+1. Resource
+1. Weight
+1. Size 
+1. Money
 
 |Problem definition version 1.2|
 |--|
