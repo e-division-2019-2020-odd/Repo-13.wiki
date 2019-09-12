@@ -25,9 +25,9 @@
 |10.|Should the bot walk go along the stairs?|No, not necessary||||
 |11.|What is the age group of Children?|10 to 13||||
 |12.|Type of walking bot that you prefer?|The bot should be a lion|||Lion|
-|13.|Do you want a lion cub or adult lion?|we want an adult lion|Adult lion|||
-|14.|Do you want you bot to respond to the users command?|yes the lion has to roar||roar||
-|14.|You want the lion to have fur around its neck?|yes,we want the fur around its neck| | |Fur|
+|13.|Do you want a lion cub or adult lion?|We want an adult lion|Adult lion|||
+|14.|Do you want you bot to respond to the users command?|Yes the lion has to roar||roar||
+|14.|You want the lion to have fur around its neck?|Yes,we want the fur around its neck| | |Fur|
 |15.|When the bot delivered?|I need the bot within 15 days| | |time|
   
 
