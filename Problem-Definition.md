@@ -25,9 +25,9 @@
 |10.|Should the bot walk go along the stairs?|No, not necessary||||
 |11.|What is the age group of Children?|10 to 13||||
 |12.|Type of walking bot that you prefer?|The bot should be a lion|||Lion|
-|13.|do you want a lion cub or adult lion?|we want an adult lion|Adult lion|||
+|13.|Do you want a lion cub or adult lion?|we want an adult lion|Adult lion|||
 |14.|Do you want you bot to respond to the users command?|yes the lion has to roar||roar||
-|14.|you want the lion to have fur around its neck?|yes,we want the fur around its neck| | |Fur|
+|14.|You want the lion to have fur around its neck?|yes,we want the fur around its neck| | |Fur|
 |15.|When the bot delivered?|I need the bot within 15 days| | |time|
   
 
@@ -37,7 +37,7 @@
  |1.|The body of the bot should be strong|
  |2.|The bot should be stable|
  |3.|Diversities in the arrangement of bones|
- |4.|interaction of the bot|
+ |4.|Interaction of the bot|
  |5.|It should be Controllable easily|
 
 
@@ -70,8 +70,8 @@
 1.  The size of the bot shouldn't exceed 15inchesx5inchesx12inches.
 1.  The weight of the bot shouldn't exceed 1.2kg.
 1.  We want fur around the lions neck.
-1.  money should be managed within 3500. 
-1.  time limitation of 15 days.
+1.  Money should be managed within 3500. 
+1.  Time limitation of 15 days.
 
 
 
@@ -82,11 +82,11 @@
 |"Design a lion which has diverse arrangements of bones,it has to be stable,strong,interactive and user friendly".Use only metal and plastic as a resource to prepare the bot,the size of the bot shouldn't exceed 15inchesx5inchesx12inches, the weight of the bot shouldn't exceed 1.2kg,the cost of the bot should be managed within 3500 and it must be covered with the fur around its neck and the bot should be delivered within 15 days. |
 
 ## Functions
-1. movements
-* moving forward,behind,right and left
-* jumping
+1. Movements
+* Moving forward,behind,right and left
+* Jumping
 2. To respond to the user's command
-* roaring
+* Roaring
 
 |Problem definition version 1.3|
 |--|
