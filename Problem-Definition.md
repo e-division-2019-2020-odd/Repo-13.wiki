@@ -13,7 +13,7 @@
 
 |Sl. No|Questions|Answers|Objective|Function|Constraint|
 |--|--|--|--|--|--|
-|1.|What is the purpose of using walking bot?|Learning it's Movements|learning|movements||
+|1.|What is the purpose of using walking bot?|Learning it's Movements|Learning|Movements||
 |2.|What type of materials should be used?|Metal & Plastic such that it should be strong|Strongness| |Resource|
 |3.|What type of actions it has to perform?|To Walk and jump| |Walking and jumping| |
 |4.|What should be the size of your bot?|Less than 15inchesx5inchesx12inches|||Size|
@@ -28,7 +28,7 @@
 |13.|Do you want a lion cub or adult lion?|We want an adult lion|Adult lion|||
 |14.|Do you want you bot to respond to the users command?|Yes the lion has to roar||roar||
 |14.|You want the lion to have fur around its neck?|Yes,we want the fur around its neck| | |Fur|
-|15.|When the bot delivered?|I need the bot within 15 days| | |time|
+|15.|When the bot delivered?|I need the bot within 15 days| | |Time|
   
 
 # 1.1 Client's objectives:-
