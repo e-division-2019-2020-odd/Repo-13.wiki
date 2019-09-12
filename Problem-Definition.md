@@ -16,9 +16,9 @@
 |1.|What is the purpose of using walking bot?|Learning it's Movements|learning|movements||
 |2.|What type of materials should be used?|Metal & Plastic such that it should be strong|Hardness| |Resource|
 |3.|What type of actions it has to perform?|To Walk and jump| |Walking and jumping| |
-|4.|What should be the size of your bot?|Less than 15inchesx5inchesx12inches|||size|
-|5.|What should be the weight of the bot?|Less than 1.2Kg|| |Weight| 
-|6.|In what way should the bot interact with the user?|The lion should roar for the user's command|User Frienldy|||
+|4.|What should be the size of your bot?|Less than 15inchesx5inchesx12inches|||Size|
+|5.|What should be the weight of the bot?|Less than 1.2 Kg|| |Weight| 
+|6.|In what way should the bot interact with the user?|The lion should roar for the user's command|User Friendly|||
 |7.|How much money would you invest?|3500 or less than it|||Money|
 |8.|What learning is expected for children?|Diversity in the way the bones are arranged|Arrangement of bones||
 |9.|What do children control over walking bot?|Forward and Backward Movement of Bot|||
