@@ -13,7 +13,7 @@
 
 |Sl. No|Questions|Answers|Objective|Function|Constraint|
 |--|--|--|--|--|--|
-|1.|What is the purpose of using walking bot?|Learning it's Movements|Learning|Movements||
+|1.|What is the purpose of using walking bot?|Learning it's Movements||Movements||
 |2.|What type of materials should be used?|Metal & Plastic such that it should be strong|Strongness| |Resource|
 |3.|What type of actions it has to perform?|To Walk and jump| |Walking and jumping| |
 |4.|What should be the size of your bot?|Less than 15inchesx5inchesx12inches|||Size|
@@ -28,7 +28,8 @@
 |13.|Do you want a lion cub or adult lion?|We want an adult lion|Adult lion|||
 |14.|Do you want you bot to respond to the users command?|Yes the lion has to roar||Roar||
 |14.|You want the lion to have fur around its neck?|Yes,we want the fur around its neck| | |Fur|
-|15.|When the bot delivered?|I need the bot within 15 days| | |Time|
+|15.|When the bot delivered?|I need the bot within december,2019| | |Time|
+
   
 
 # 1.1 Client's objectives:-
@@ -63,7 +64,7 @@
 
 |Problem definition version 1.1|
 |--|
-|"Design a lion which has diverse arrangements of bones,it has to be stable,strong,interactive and user friendly". |
+|"Design a lion bot which has diverse arrangements of bones,it has to be stable,strong,interactive and user friendly". |
 
 ## Constraints
 1.  Use only metal and plastic as a resource to prepare the bot.
@@ -71,7 +72,8 @@
 1.  The weight of the bot shouldn't exceed 1.2kg.
 1.  We want fur around the lions neck.
 1.  Money should be managed within 3500. 
-1.  Time limitation of 15 days.
+1.  Time limitation of 5 months.
+
 
 
 
@@ -79,7 +81,7 @@
 
 |Problem definition version 1.2|
 |--|
-|"Design a lion which has diverse arrangements of bones,it has to be stable,strong,interactive and user friendly".Use only metal and plastic as a resource to prepare the bot,the size of the bot shouldn't exceed 15inchesx5inchesx12inches, the weight of the bot shouldn't exceed 1.2kg,the cost of the bot should be managed within 3500 and it must be covered with the fur around its neck and the bot should be delivered within 15 days. |
+|"Design a lion bot which has diverse arrangements of bones,it has to be stable,strong,interactive and user friendly".Use only metal and plastic as a resource to prepare the bot,the size of the bot shouldn't exceed 15inchesx5inchesx12inches, the weight of the bot shouldn't exceed 1.2kg,the cost of the bot should be managed within 3500 and it must be covered with the fur around its neck and the bot should be delivered within 5 monthss.|
 
 ## Functions
 1. Movements
@@ -90,7 +92,7 @@
 
 |Problem definition version 1.3|
 |--|
-|"Design a lion which has diverse arrangements of bones,it has to be stable,strong,interactive and user friendly".Use only metal and plastic as a resource to prepare the bot,the size of the bot shouldn't exceed 15inchesx5inchesx12inches, the weight of the bot shouldn't exceed 1.2kg,the cost of the bot should be managed within 3500 and it must be covered with the fur around its neck and the bot should be delivered within 15 days.The bot has to perform movements like moving forward,behind,right,left and jumping and respond to the user by roaring. |
+|"Design a lion bot which has diverse arrangements of bones,it has to be stable,strong,interactive and user friendly".Use only metal and plastic as a resource to prepare the bot,the size of the bot shouldn't exceed 15inchesx5inchesx12inches, the weight of the bot shouldn't exceed 1.2kg,the cost of the bot should be managed within 3500 and it must be covered with the fur around its neck and the bot should be delivered within 5 months.The bot has to perform movements like moving forward,behind,right,left and jumping and respond to the user by roaring. |
 
 
 
