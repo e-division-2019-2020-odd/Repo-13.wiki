@@ -1,0 +1,3 @@
+|Problem definition|
+|--|
+|"Design a lion bot which has diverse arrangements of bones, it has to be stable, strong, interactive and user friendly. Use only metal and plastic as a resource to prepare the bot, the size of the bot shouldn't exceed 15inchesx5inchesx12inches, the weight of the bot shouldn't exceed 1.2kg, the cost of the bot should be managed within Rs.3500 and it must be covered with the fur around its neck and the bot should be delivered within 5 months. The bot has to perform movements like moving forward, behind, right, left and jumping and respond to the user by roaring." |
