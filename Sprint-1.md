@@ -186,12 +186,12 @@ void loop()
 
 }
 
-## Images :-
-1. ![](https://github.com/e-division-2019-2020-odd/Repo-13/blob/master/s1.jpg?raw=true)
-2. ![](https://github.com/e-division-2019-2020-odd/Repo-13/blob/master/s11.jpg?raw=true)
-3. ![](https://github.com/e-division-2019-2020-odd/Repo-13/blob/master/s11111111.jpg?raw=true)
-4. ![](https://github.com/e-division-2019-2020-odd/Repo-13/blob/master/s111.jpg?raw=true)
-5. ![](https://github.com/e-division-2019-2020-odd/Repo-13/blob/master/s1111.jpg?raw=true)
-6. ![](https://github.com/e-division-2019-2020-odd/Repo-13/blob/master/s11111.jpg?raw=true)
-7. ![](https://github.com/e-division-2019-2020-odd/Repo-13/blob/master/s111111.jpg?raw=true)
-8. ![](https://github.com/e-division-2019-2020-odd/Repo-13/blob/master/s1111111.jpg?raw=true)
+## Images :- 
+![](https://github.com/e-division-2019-2020-odd/Repo-13/blob/master/s1.jpg?raw=true)
+![](https://github.com/e-division-2019-2020-odd/Repo-13/blob/master/s11.jpg?raw=true)
+![](https://github.com/e-division-2019-2020-odd/Repo-13/blob/master/s11111111.jpg?raw=true)
+![](https://github.com/e-division-2019-2020-odd/Repo-13/blob/master/s111.jpg?raw=true)
+![](https://github.com/e-division-2019-2020-odd/Repo-13/blob/master/s1111.jpg?raw=true)
+![](https://github.com/e-division-2019-2020-odd/Repo-13/blob/master/s11111.jpg?raw=true)
+![](https://github.com/e-division-2019-2020-odd/Repo-13/blob/master/s111111.jpg?raw=true)
+![](https://github.com/e-division-2019-2020-odd/Repo-13/blob/master/s1111111.jpg?raw=true)
