@@ -32,8 +32,10 @@ int d3=500;
 
 int d2=800;
 
-void setup() 
+void setup( ) 
+
 {
+
   pinMode(30,OUTPUT);//left back back:
 
   pinMode(31,OUTPUT);//left back front:
