@@ -16,7 +16,7 @@ int trig = 9;
 
 int echo = 10;
 
-void setup() 
+void setup( ) 
 
 {
 
@@ -46,7 +46,7 @@ void setup()
 
 }
 
-void loop() 
+void loop( ) 
 
 {
 
