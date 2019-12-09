@@ -2,6 +2,8 @@
 ## Fabrication plan :- 
 The Body of the bot is built through 5 mm and 10 mm high density foam sheet with the use of 843 gum.
 ## Program :- 
+#include <SD.h>
+
 #include <TMRpcm.h>
 
 #include <PI.h>
@@ -141,7 +143,7 @@ void loop( )
 
  {
 
-   if(Serial.available())
+   if(Serial.available( ) )
 
      {       
        x = Serial.read();
