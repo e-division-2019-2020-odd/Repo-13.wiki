@@ -78,7 +78,8 @@ void setup( )
 
 }
 
-void loop() 
+void loop( )
+ 
 {
 
    if(x=='3')
