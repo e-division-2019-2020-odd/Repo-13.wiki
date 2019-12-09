@@ -12,7 +12,7 @@ int d4 = 4000;
 
 int d = 1000000;
 
-void setup() 
+void setup( ) 
 
 {
 
@@ -36,7 +36,7 @@ void setup()
 
 }  
  
-void loop() 
+void loop( ) 
 
 { 
 
