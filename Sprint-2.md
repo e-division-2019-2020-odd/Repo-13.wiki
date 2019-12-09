@@ -6,7 +6,7 @@ The Head part of the bot is built through 5 mm high density foam sheet with the 
 
 #include <TMRpcm.h>
 
-#include <PI.h>
+#include <SPI.h>
 
 TMRpcm music;
 
